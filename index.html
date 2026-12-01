@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ScholarSprint multi-agent tutoring company demonstration" />
+    <title>ScholarSprint — Multi-agent tutoring studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ScholarSprint home">
+        <span class="brand-mark">S</span>
+        <span>ScholarSprint</span>
+      </a>
+      <nav aria-label="Project sections">
+        <a href="#team">Team</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#review">QA loop</a>
+        <a href="#comparison">Comparison</a>
+      </nav>
+      <span class="status-pill"><span class="pulse"></span> QA approved</span>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">A one-person company · powered by a five-agent team</p>
+          <h1>One boss. Five focused agents. One study kit that survived review.</h1>
+          <p class="lede">ScholarSprint turns a single request into a researched, designed, tested, and revised learning experience—without the boss coordinating specialists by hand.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#deliverable">Explore the final kit</a>
+            <a class="button button-secondary" href="docs/comparison.md">Read the evidence</a>
+          </div>
+          <dl class="hero-metrics" aria-label="Project metrics">
+            <div><dt>5</dt><dd>distinct roles</dd></div>
+            <div><dt>2</dt><dd>AI tools</dd></div>
+            <div><dt>1</dt><dd>revision cycle</dd></div>
+            <div><dt>24/24</dt><dd>final rubric</dd></div>
+          </dl>
+        </div>
+        <aside class="brief-card" aria-label="Boss request summary">
+          <div class="brief-top"><span>Incoming brief</span><span class="tag">Coordinator only</span></div>
+          <h2>Confidence intervals, made teachable</h2>
+          <ul class="check-list">
+            <li>Exactly 60 minutes</li>
+            <li>Two worked examples</li>
+            <li>Six-question mastery check</li>
+            <li>No-calculator arithmetic</li>
+            <li>Correct the 95% misconception</li>
+          </ul>
+          <div class="route"><span>Boss</span><b>→</b><span class="route-highlight">Coordinator</span><b>→</b><span>Team</span></div>
+        </aside>
+      </section>
+
+      <section class="section" id="team">
+        <div class="section-heading">
+          <div><p class="eyebrow">Company design</p><h2>A role for every failure mode</h2></div>
+          <p>Each agent receives a bounded job, known inputs, exact outputs, and a measurable quality bar.</p>
+        </div>
+        <div class="team-grid">
+          <article class="role-card coordinator"><span class="tool codex">Codex</span><div class="avatar">CO</div><h3>Coordinator</h3><p>Owns scope, tasks, handoffs, revision routing, and the only line to the boss.</p><span class="role-output">Output: release decision</span></article>
+          <article class="role-card"><span class="tool claude">Claude Code</span><div class="avatar">CA</div><h3>Curriculum Analyst</h3><p>Builds the concept sequence, prerequisite bridge, and misconception map.</p><span class="role-output">Output: concept map</span></article>
+          <article class="role-card"><span class="tool claude">Claude Code</span><div class="avatar">LD</div><h3>Lesson Designer</h3><p>Turns the concept map into an exact 60-minute learning experience.</p><span class="role-output">Output: timed lesson</span></article>
+          <article class="role-card"><span class="tool codex">Codex</span><div class="avatar">AB</div><h3>Assessment Builder</h3><p>Creates six diagnostic questions with independently checked answers.</p><span class="role-output">Output: mastery check</span></article>
+          <article class="role-card reviewer"><span class="tool codex">Codex</span><div class="avatar">QA</div><h3>QA Reviewer</h3><p>Recalculates, traces every constraint, rejects v1, and verifies the fixes.</p><span class="role-output">Output: pass or fail</span></article>
+        </div>
+      </section>
+
+      <section class="section workflow-section" id="workflow">
+        <div class="section-heading light">
+          <div><p class="eyebrow">File-based handoffs</p><h2>No human copy/paste relay</h2></div>
+          <p>Each terminal watches the same workspace. Tasks name owners and output paths; files unlock downstream work.</p>
+        </div>
+        <ol class="timeline">
+          <li><span>01</span><div><b>Boss brief</b><small>One request to Coordinator</small></div></li>
+          <li><span>02</span><div><b>Task files</b><small>One per specialist</small></div></li>
+          <li><span>03</span><div><b>v1 outputs</b><small>Saved to shared folder</small></div></li>
+          <li><span>04</span><div><b>QA rejection</b><small>Three blockers routed</small></div></li>
+          <li><span>05</span><div><b>Owner revisions</b><small>v1 remains untouched</small></div></li>
+          <li><span>06</span><div><b>QA release</b><small>Regression checks pass</small></div></li>
+        </ol>
+      </section>
+
+      <section class="section" id="review">
+        <div class="section-heading">
+          <div><p class="eyebrow">Review loop</p><h2>QA found what one pass missed</h2></div>
+          <div class="verdicts"><span class="fail-badge">Round 1 · FAIL</span><span class="arrow">→</span><span class="pass-badge">Round 2 · PASS</span></div>
+        </div>
+        <div class="fix-grid">
+          <article><span class="severity">Blocker 01</span><h3>Timing did not add up</h3><div class="before-after"><p><b>Before</b><span>Agenda ended at minute 58</span></p><p><b>After</b><span>5+8+10+12+10+8+7 = 60</span></p></div></article>
+          <article><span class="severity">Blocker 02</span><h3>Conditions contradicted method</h3><div class="before-after"><p><b>Before</b><span>n=16, strong skew, still used t</span></p><p><b>After</b><span>Symmetric, no outliers, RIN passes</span></p></div></article>
+          <article><span class="severity">Blocker 03</span><h3>Interpretation was backwards</h3><div class="before-after"><p><b>Before</b><span>“95% probability μ is inside”</span></p><p><b>After</b><span>95% long-run method capture rate</span></p></div></article>
+        </div>
+      </section>
+
+      <section class="section deliverable-section" id="deliverable">
+        <div class="section-heading">
+          <div><p class="eyebrow">Final deliverable</p><h2>The reviewed study kit</h2></div>
+          <span class="pass-badge">All 14 acceptance checks passed</span>
+        </div>
+        <div class="kit-shell">
+          <div class="tabs" role="tablist" aria-label="Study kit views">
+            <button role="tab" aria-selected="true" aria-controls="overview-panel" id="overview-tab" data-tab="overview">Overview</button>
+            <button role="tab" aria-selected="false" aria-controls="lesson-panel" id="lesson-tab" data-tab="lesson">60-minute lesson</button>
+            <button role="tab" aria-selected="false" aria-controls="quiz-panel" id="quiz-tab" data-tab="quiz">Try the mastery check</button>
+          </div>
+          <section class="tab-panel active" id="overview-panel" role="tabpanel" aria-labelledby="overview-tab">
+            <div class="formula-card"><span>Confidence interval</span><strong>x̄ ± t* × s/√n</strong><small>estimate ± margin of error</small></div>
+            <div class="learning-grid">
+              <div><span class="number">01</span><h3>What moves?</h3><p>Sample means vary. The population mean stays fixed.</p></div>
+              <div><span class="number">02</span><h3>Check RIN</h3><p>Random, Independent, and Nearly normal.</p></div>
+              <div><span class="number">03</span><h3>Build it</h3><p>Critical value × standard error gives the margin.</p></div>
+              <div><span class="number">04</span><h3>Say it correctly</h3><p>95% describes the method's long-run success.</p></div>
+            </div>
+          </section>
+          <section class="tab-panel" id="lesson-panel" role="tabpanel" aria-labelledby="lesson-tab" hidden>
+            <div class="lesson-layout">
+              <div class="agenda-list"><h3>Agenda</h3><ol><li><b>5 min</b> Sampling hook</li><li><b>8 min</b> Sampling distributions</li><li><b>10 min</b> Formula + RIN</li><li><b>12 min</b> Worked Example 1</li><li><b>10 min</b> Interpretation sort</li><li><b>8 min</b> Worked Example 2</li><li><b>7 min</b> Mastery check</li></ol></div>
+              <div class="example-card"><span>Worked Example 1</span><h3>Average weekly study time</h3><p>n=25 · x̄=7.0 hours · s=2.5 · t*=2.0</p><div class="calculation"><code>SE = 2.5/5 = 0.5</code><code>ME = 2(0.5) = 1.0</code><code>CI = (6.0, 8.0) hours</code></div><p class="callout">Across repeated samples, about 95% of intervals made this way capture μ.</p></div>
+            </div>
+          </section>
+          <section class="tab-panel" id="quiz-panel" role="tabpanel" aria-labelledby="quiz-tab" hidden>
+            <form id="quiz-form"><div id="quiz-questions"></div><div class="quiz-actions"><button class="button button-primary" type="submit">Check all six</button><button class="button button-secondary" type="reset">Reset</button><output id="quiz-score" aria-live="polite"></output></div></form>
+          </section>
+        </div>
+      </section>
+
+      <section class="section comparison-section" id="comparison">
+        <div class="section-heading light"><div><p class="eyebrow">Demonstration of value</p><h2>Same request. Different process.</h2></div><p>The team wins on verification and constraint tracking; the single AI wins on speed and simplicity.</p></div>
+        <div class="score-grid">
+          <article class="score-card baseline"><div><span>Single AI · one prompt</span><strong>16<small>/24</small></strong></div><div class="score-bar"><i style="--score:66.7%"></i></div><ul><li>Fast, compact first draft</li><li>Agenda stopped at minute 57</li><li>Missed a small-sample condition issue</li></ul></article>
+          <article class="score-card team-score"><div><span>Multi-agent · reviewed</span><strong>24<small>/24</small></strong></div><div class="score-bar"><i style="--score:100%"></i></div><ul><li>Every constraint traceable</li><li>Independent numerical recheck</li><li>Before/after revision evidence</li></ul></article>
+        </div>
+        <p class="tradeoff"><b>Honest tradeoff:</b> five agents create more files and coordination overhead. That cost is worthwhile here because the output teaches a technical idea and small mistakes matter.</p>
+      </section>
+    </main>
+
+    <footer><div><span class="brand-mark">S</span><b>ScholarSprint</b></div><p>Built as a Prompt Engineering multi-agent demonstration · 2026</p><a href="outputs/team/final/release-note.md">Release evidence →</a></footer>
+  </body>
+</html>

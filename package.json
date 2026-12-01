@@ -1,0 +1,14 @@
+{
+  "name": "prompt-eng-a5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ScholarSprint: a Herdr-orchestrated one-person AI tutoring company",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-workflow.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
