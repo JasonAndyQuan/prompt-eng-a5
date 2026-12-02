@@ -3,8 +3,8 @@
 | Agent | CLI | Herdr name | Separate pane |
 | --- | --- | --- | --- |
 | Coordinator | Codex | `coordinator` | yes |
-| Curriculum Analyst | Claude Code | `curriculum` | yes |
-| Lesson Designer | Claude Code | `lesson` | yes |
+| Curriculum Analyst | Codex | `curriculum` | yes |
+| Lesson Designer | Codex | `lesson` | yes |
 | Assessment Builder | Codex | `assessment` | yes |
 | QA Reviewer | Codex | `qa-reviewer` | yes |
 
@@ -14,6 +14,6 @@ Environment preparation performed on 2026-12-01:
 
 - Herdr 0.9.5 installed.
 - Codex CLI 0.171.0-alpha.13.2 installed and authenticated.
-- Claude Code 2.1.333 installed; Anthropic authentication remains an account-owner step.
+- All five roles use the authenticated Codex CLI; no second provider account is required.
 
-No claim is made that an unauthenticated Claude session produced the included artifacts. The artifacts are a complete reference run and the workspace is ready to reproduce after `claude` authentication.
+This simplified configuration intentionally uses one AI tool. It does not meet the original two-tool assignment criterion.

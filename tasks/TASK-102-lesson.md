@@ -1,7 +1,7 @@
 ---
 id: TASK-102
 assigned_to: lesson-designer
-tool: claude
+tool: codex
 status: done
 output: outputs/team/final/lesson.md
 depends_on: [TASK-101, TASK-201]

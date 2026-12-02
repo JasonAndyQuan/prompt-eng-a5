@@ -1,6 +1,6 @@
 # Reference handoff log
 
-This is the canonical file-level trace for the included reference run, not a raw Herdr terminal export. It shows how the live run must proceed: the boss speaks only to the Coordinator, and specialist deliverables move through the shared workspace rather than manual copy/paste between panes. Capture the live Herdr panes after both tools are authenticated before presenting this as executed two-tool evidence.
+This is the canonical file-level trace for the included reference run, not a raw Herdr terminal export. It shows how the live run must proceed: the boss speaks only to the Coordinator, and specialist deliverables move through the shared workspace rather than manual copy/paste between panes. Capture the live Codex panes before presenting this as executed multi-agent evidence.
 
 | Time (PST) | From → To | File event | Result |
 | --- | --- | --- | --- |
