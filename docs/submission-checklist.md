@@ -2,7 +2,8 @@
 
 ## Required links
 
-- GitHub repository URL: `ADD AFTER PUSH`
+- GitHub repository URL: <https://github.com/JasonAndyQuan/prompt-eng-a5>
+- Live app URL: <https://jasonandyquan.github.io/prompt-eng-a5/>
 - 1–2 minute demo video URL: `ADD AFTER UPLOAD`
 
 ## Before submitting the Google Form

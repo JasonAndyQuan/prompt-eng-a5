@@ -2,6 +2,9 @@
 
 ScholarSprint demonstrates a five-agent company coordinated in [Herdr](https://herdr.dev/). The boss gives one request to one Coordinator; separate Curriculum, Lesson, Assessment, and QA agents exchange work through task and output files. Codex and Claude Code are assigned across the team.
 
+- **Live app:** <https://jasonandyquan.github.io/prompt-eng-a5/>
+- **GitHub repository:** <https://github.com/JasonAndyQuan/prompt-eng-a5>
+
 The sample assignment is intentionally testable:
 
 > Create a 60-minute study kit for a college student preparing for an introductory statistics exam on confidence intervals. It must work without a calculator, include two worked examples and a six-question mastery check, address common misconceptions, and remain readable at roughly Grade 9–10 level.
@@ -70,10 +73,9 @@ To demonstrate the review loop, show:
 
 The repository is complete locally. Before submitting the Google Form:
 
-1. Create a GitHub repository and push this folder.
-2. Record the Herdr workspace and browser dashboard using `docs/demo-script.md`.
-3. Upload the video to YouTube (unlisted is fine unless the instructor says otherwise).
-4. Add both URLs to `docs/submission-checklist.md` and submit them through the form.
+1. Record the Herdr workspace and browser dashboard using `docs/demo-script.md`.
+2. Upload the video to YouTube (unlisted is fine unless the instructor says otherwise).
+3. Add the video URL to `docs/submission-checklist.md` and submit it with the repository URL through the form.
 
 The repository does not fabricate a GitHub or video URL; those require the student's own accounts.
 
