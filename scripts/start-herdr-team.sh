@@ -15,6 +15,12 @@ if ! codex login status 2>&1 | grep -q 'Logged in'; then
   exit 1
 fi
 
+if herdr agent get coordinator >/dev/null 2>&1; then
+  echo "ScholarSprint is already running in Herdr. Talk only to the agent named: coordinator"
+  herdr agent list
+  exit 0
+fi
+
 created=$(herdr workspace create --cwd "$project_dir" --label ScholarSprint --no-focus)
 coordinator_pane=$(printf '%s\n' "$created" | jq -r '.result.root_pane.pane_id')
 
