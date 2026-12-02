@@ -2,7 +2,6 @@
 
 ScholarSprint demonstrates a five-agent company coordinated in [Herdr](https://herdr.dev/). The boss gives one request to one Coordinator; separate Curriculum, Lesson, Assessment, and QA agents exchange work through task and output files. Codex and Claude Code are assigned across the team.
 
-- **Live app:** <https://jasonandyquan.github.io/prompt-eng-a5/>
 - **GitHub repository:** <https://github.com/JasonAndyQuan/prompt-eng-a5>
 
 The sample assignment is intentionally testable:
