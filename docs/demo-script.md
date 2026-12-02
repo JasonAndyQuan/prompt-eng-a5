@@ -8,7 +8,7 @@
 
 ## 0:12–0:30 — Herdr team
 
-“Herdr runs five named agents in separate terminal panes in one workspace. The Coordinator, Assessment Builder, and QA Reviewer use Codex; the Curriculum Analyst and Lesson Designer use Gemini CLI. Each role has its own job, inputs, outputs, and quality bar.”
+“Herdr runs five named Codex agents in separate terminal panes in one workspace. Each role has its own job, inputs, outputs, and quality bar.”
 
 **Show:** live Herdr workspace/sidebar, then briefly open `roles/qa-reviewer.md`.
 

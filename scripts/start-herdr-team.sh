@@ -3,7 +3,7 @@ set -euo pipefail
 
 project_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 
-for command_name in herdr jq codex gemini; do
+for command_name in herdr jq codex; do
   if ! command -v "$command_name" >/dev/null 2>&1; then
     echo "Missing required command: $command_name" >&2
     exit 1
@@ -31,8 +31,8 @@ split_4=$(herdr pane split "$lesson_pane" --direction right --no-focus)
 qa_pane=$(printf '%s\n' "$split_4" | jq -r '.result.pane.pane_id')
 
 herdr agent start coordinator --kind codex --pane "$coordinator_pane" --timeout 120000 --
-herdr agent start curriculum --kind gemini --pane "$curriculum_pane" --timeout 120000 --
-herdr agent start lesson --kind gemini --pane "$lesson_pane" --timeout 120000 --
+herdr agent start curriculum --kind codex --pane "$curriculum_pane" --timeout 120000 --
+herdr agent start lesson --kind codex --pane "$lesson_pane" --timeout 120000 --
 herdr agent start assessment --kind codex --pane "$assessment_pane" --timeout 120000 --
 herdr agent start qa-reviewer --kind codex --pane "$qa_pane" --timeout 120000 --
 

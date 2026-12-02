@@ -1,7 +1,7 @@
 ---
 id: TASK-101
 assigned_to: curriculum-analyst
-tool: gemini
+tool: codex
 status: done
 output: outputs/team/v1/concept-map.md
 depends_on: [TASK-100]

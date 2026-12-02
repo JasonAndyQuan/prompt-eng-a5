@@ -17,19 +17,6 @@ test('all five distinct roles exist', () => {
   for (const file of files) assert.ok(existsSync(resolve(root, file)), file);
 });
 
-test('task assignments use at least two AI tools', () => {
-  const taskFiles = [
-    'tasks/TASK-100-coordinator.md',
-    'tasks/TASK-101-curriculum.md',
-    'tasks/TASK-102-lesson.md',
-    'tasks/TASK-103-assessment.md',
-    'tasks/TASK-104-qa-review.md'
-  ];
-  const tools = new Set(taskFiles.map((file) => read(file).match(/^tool: (.+)$/m)?.[1]));
-  tools.delete(undefined);
-  assert.deepEqual([...tools].sort(), ['codex', 'gemini']);
-});
-
 test('the review loop fails first and passes after revision', () => {
   assert.match(read('outputs/review/qa-review-round-1.md'), /Verdict: FAIL/);
   assert.match(read('outputs/review/qa-review-round-2.md'), /Verdict: PASS/);

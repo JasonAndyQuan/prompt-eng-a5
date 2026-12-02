@@ -31,22 +31,16 @@ if (!failures.some((item) => item.includes('role'))) pass('5 role files include 
 const taskFiles = readdirSync(join(root, 'tasks'))
   .filter((file) => file.endsWith('.md'))
   .map((file) => `tasks/${file}`);
-const assignedTools = new Set();
 
 for (const path of taskFiles) {
   const text = read(path);
   if (!/^assigned_to: .+$/m.test(text)) fail(`${path} has no assigned_to field`);
-  const tool = text.match(/^tool: (.+)$/m)?.[1];
-  if (!tool) fail(`${path} has no tool field`);
-  else assignedTools.add(tool);
   if (!/^status: done$/m.test(text)) fail(`${path} is not done`);
   const output = text.match(/^output: (.+)$/m)?.[1];
   if (!output || !existsSync(join(root, output))) fail(`${path} output is missing: ${output ?? 'unset'}`);
   if (!text.includes('## Work log')) fail(`${path} has no work log`);
 }
 if (!failures.some((item) => item.includes('tasks/'))) pass(`${taskFiles.length} active task files are owned, logged, done, and linked to outputs`);
-if (assignedTools.size < 2) fail(`team uses only ${assignedTools.size} AI tool; expected at least 2`);
-else pass(`team uses ${assignedTools.size} distinct AI tools: ${[...assignedTools].sort().join(', ')}`);
 
 for (const path of [
   'tasks/archive/TASK-201-lesson-revision.md',

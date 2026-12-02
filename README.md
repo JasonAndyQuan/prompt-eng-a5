@@ -1,6 +1,6 @@
 # ScholarSprint — a one-person AI tutoring company
 
-ScholarSprint demonstrates a five-agent company coordinated in [Herdr](https://herdr.dev/). The boss gives one request to one Coordinator; separate Curriculum, Lesson, Assessment, and QA agents exchange work through task and output files. Codex and Gemini CLI are assigned across the team.
+ScholarSprint demonstrates a five-agent company coordinated in [Herdr](https://herdr.dev/). The boss gives one request to one Coordinator; separate Curriculum, Lesson, Assessment, and QA agents exchange work through task and output files. Every role runs in its own Codex terminal.
 
 - **GitHub repository:** <https://github.com/JasonAndyQuan/prompt-eng-a5>
 
@@ -21,12 +21,14 @@ The sample assignment is intentionally testable:
 | Role | Tool | Responsibility |
 | --- | --- | --- |
 | Coordinator | Codex | Clarify scope, create tasks, manage handoffs, report to boss |
-| Curriculum Analyst | Gemini CLI | Build concept map and misconception guidance |
-| Lesson Designer | Gemini CLI | Turn the concept map into a 60-minute lesson |
+| Curriculum Analyst | Codex | Build concept map and misconception guidance |
+| Lesson Designer | Codex | Turn the concept map into a 60-minute lesson |
 | Assessment Builder | Codex | Create and revise the mastery check and answer key |
 | QA Reviewer | Codex | Audit accuracy, constraints, readability, and integration |
 
 Each role has a complete instruction file under `roles/` with its job, inputs, outputs, process, and quality bar.
+
+> **Requirement caveat:** This Codex-only variant does not satisfy the original assignment's requirement to use at least two different AI tools. It preserves the multi-agent role, handoff, and review workflow without requiring a second paid provider.
 
 ## Run the deliverable
 
@@ -47,16 +49,7 @@ The validation script checks role instructions, task ownership/status, required 
 
 ## Run the team in Herdr
 
-Prerequisites: Herdr, Codex CLI, Gemini CLI, `jq`, an authenticated Codex account, and a Google account. Gemini CLI supports free personal Google-account authentication.
-
-Install and authenticate Gemini once before starting the team:
-
-```bash
-npm install -g @google/gemini-cli
-gemini
-```
-
-When Gemini asks for an authentication method, choose **Sign in with Google**, finish the browser sign-in, then exit back to the shell.
+Prerequisites: Herdr, Codex CLI, `jq`, and an authenticated Codex account.
 
 ```bash
 herdr integration install codex
@@ -88,4 +81,4 @@ The repository does not fabricate a GitHub or video URL; those require the stude
 
 ### Evidence integrity note
 
-The checked-in tasks, outputs, and QA reports form a complete **reference run** for the workflow. They are not presented as a raw export of a live Herdr session. Herdr, Codex, and Gemini CLI are installed on the current machine; Gemini's Google sign-in remains an account-owner step. Run the team and record the Herdr panes before presenting the live two-tool execution in the submission video.
+The checked-in tasks, outputs, and QA reports form a complete **reference run** for the workflow. They are not presented as a raw export of a live Herdr session. Herdr and Codex are installed and Codex is authenticated on the current machine. Run the team and record the Herdr panes before presenting the live multi-agent execution in the submission video.
