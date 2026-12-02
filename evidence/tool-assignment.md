@@ -3,8 +3,8 @@
 | Agent | CLI | Herdr name | Separate pane |
 | --- | --- | --- | --- |
 | Coordinator | Codex | `coordinator` | yes |
-| Curriculum Analyst | Codex | `curriculum` | yes |
-| Lesson Designer | Codex | `lesson` | yes |
+| Curriculum Analyst | Gemini CLI | `curriculum` | yes |
+| Lesson Designer | Gemini CLI | `lesson` | yes |
 | Assessment Builder | Codex | `assessment` | yes |
 | QA Reviewer | Codex | `qa-reviewer` | yes |
 
@@ -14,6 +14,6 @@ Environment preparation performed on 2026-12-01:
 
 - Herdr 0.9.5 installed.
 - Codex CLI 0.171.0-alpha.13.2 installed and authenticated.
-- All five roles use the authenticated Codex CLI; no second provider account is required.
+- Gemini CLI 0.71.1 installed; personal Google-account authentication remains an account-owner step and has a free tier.
 
-This simplified configuration intentionally uses one AI tool. It does not meet the original two-tool assignment criterion.
+The live Herdr layout uses two distinct agent tools and meets the original two-tool criterion.

@@ -75,6 +75,7 @@ nav a:hover::after, nav a:focus-visible::after { right: 0; }
 .role-card.reviewer { border-color: #b9e6d9; background: #edfff9; }
 .tool { align-self: flex-end; padding: .27rem .5rem; border-radius: 999px; font-size: .67rem; font-weight: 850; letter-spacing: .04em; text-transform: uppercase; }
 .tool.codex { color: #3032a8; background: #e6e6ff; }
+.tool.gemini { color: #0b665c; background: #dff7ef; }
 .avatar { display: grid; place-items: center; width: 48px; height: 48px; margin-top: -1rem; border-radius: 15px; color: white; background: var(--ink); font-size: .8rem; font-weight: 900; }
 .coordinator .avatar { background: var(--indigo); }
 .reviewer .avatar { background: var(--teal); }
